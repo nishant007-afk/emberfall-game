@@ -19,10 +19,11 @@ Play online: https://nishant007-afk.github.io/emberfall-game/
 
 ## Co-op multiplayer
 
-- Private rooms: the host clicks HOST ROOM and shares the 6 character code.
-  Friends enter it and click JOIN.
-- Public rooms: HOST PUBLIC claims a public slot, JOIN PUBLIC finds the first
-  open one. No code needed.
+- Private rooms: the host clicks HOST, shares the 6 character code (click it to
+  copy), then hits PLAY. Friends enter the code and click JOIN, or drop in
+  mid-run.
+- Public rooms: HOST PUBLIC claims a public slot, then PLAY. JOIN PUBLIC finds
+  an open room instantly. No code needed.
 - The host simulates the world and guests stream inputs and damage events.
   XP, drafts, and progression are shared as a team. Players who fall get
   back up next to a teammate after 5 seconds. The run ends when everyone
