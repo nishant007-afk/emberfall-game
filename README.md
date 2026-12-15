@@ -1,7 +1,6 @@
 # Emberfall
 
-A tiny flame, a hungry forest. Survive escalating shadow swarms, harvest
-starlight, draft boons, and see how long the dark lets you live.
+Emberfall is a browser arena-survival game about a tiny flame in a forest full of shadows. Runs escalate as shadow swarms grow, starlight is harvested to level up and draft boons, and every run ends when the flame goes out.
 
 ## How to play
 
