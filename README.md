@@ -3,8 +3,6 @@
 A tiny flame, a hungry forest. Survive escalating shadow swarms, harvest
 starlight, draft boons, and see how long the dark lets you live.
 
-Play online: https://nishant007-afk.github.io/emberfall-game/
-
 ## How to play
 
 - Move with WASD, arrow keys, or by dragging. On touch screens, drag anywhere
